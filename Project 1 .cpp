@@ -17,6 +17,12 @@ cin >> num2 ;
 
 sum = num1 + num2 ;
 cout << " the summation is:"<<" "<< sum << endl ;
+if (num1 > num2){
+    max = num1 ;
+} else {
+    max = num2 ;
+}
+cout <<"the maximom number is:"<< " " << max <, endl ; 
 
     return0;
 }
