@@ -15,5 +15,12 @@ cin >> num1 ;
 cout << "number two is :"<<" " ;
 cin >> num2 ;
 
+if (num1 > num2){
+    max = num1 ;
+} else {
+    max = num2 ;
+}
+cout <<"the maximom number is:"<< " " << max <, endl ; 
+
     return0;
 }
