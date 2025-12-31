@@ -15,5 +15,8 @@ cin >> num1 ;
 cout << "number two is :"<<" " ;
 cin >> num2 ;
 
+sum = num1 + num2 ;
+cout << " the summation is:"<<" "<< sum << endl ;
+
     return0;
 }
