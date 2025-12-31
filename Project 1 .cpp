@@ -9,7 +9,11 @@ using namespace st;
 int main(){
 
 int num1 ,num2 ,result ,sum=0 ,max=0 ;
-cin >> num1 >> num2 ;
+cout <<"please Enter the numbers " << endl;
+cout << "number one is :"<<" " ;
+cin >> num1 ;
+cout << "number two is :"<<" " ;
+cin >> num2 ;
 
     return0;
 }
